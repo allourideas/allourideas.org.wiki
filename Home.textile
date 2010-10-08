@@ -1,3 +1,4 @@
 Welcome to the allourideas wiki!
 
-There is some documentation for the project in the pairwise-API wiki here: http://github.com/allourideas/pairwise-api/wiki
+There is some documentation for the project in the pairwise-API wiki here: 
+[[http://github.com/allourideas/pairwise-api/wiki]]
