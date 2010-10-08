@@ -1,0 +1,1 @@
+Welcome to the allourideas.org wiki!
