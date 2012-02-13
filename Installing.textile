@@ -12,14 +12,12 @@ This code depends on the "pairwise-api.":https://github.com/allourideas/pairwise
 
 h2. Download code
 
-<pre><code>
-git clone git://github.com/allourideas/allourideas.org.git
+<pre><code>git clone git://github.com/allourideas/allourideas.org.git
 </code></pre>
 
 h2. Install the necessary gems
 
-<pre><code>
-cd allourideas.org
+<pre><code>cd allourideas.org
 bundle install --path vendor/ --binstubs
 </code></pre>
 
@@ -37,8 +35,7 @@ Decompress the file and put it in <code>allourideas.org/db/</code>
 h2. Set up the mysql database
 
 Open <code>config/database.yml</code> in the allourideas.org directory and edit the file, making sure the user (perhaps root) has access. I added the lines: 
-<pre><code>
-host: localhost
+<pre><code>host: localhost
 user: root
 password: my_password
 </code></pre>
@@ -55,8 +52,7 @@ h2. Create an authorized 'allourideas' user on the pairwise site.
 
 Since the pairwise api server authenticates each request we make to it, we'll need to create an allourideas user and photocracy user on the pairwise site.  These commands should be run on your install of the pairwise API.
 <pre>
-<code>
-cd pairwise-api
+<code>cd ../pairwise-api
 ./bin/rake util:useradd[pairwisetest@dkapadia.com,wheatthins]
 ./bin/rake util:useradd[photocracytest@dkapadia.com,saltines]
 </code>
