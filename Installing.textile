@@ -36,7 +36,7 @@ Decompress the file and put it in <code>allourideas.org/db/</code>
 
 h2. Set up the mysql database
 
-Open config/database.yml in the allourideas.org directory and edit the file, making sure the user (perhaps root) has access. I added the lines: 
+Open <code>config/database.yml</code> in the allourideas.org directory and edit the file, making sure the user (perhaps root) has access. I added the lines: 
 <pre><code>
 host: localhost
 user: root
