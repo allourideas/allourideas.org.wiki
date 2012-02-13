@@ -51,12 +51,10 @@ At this point, you should be able to see a rendered version of the front page by
 h2. Create an authorized 'allourideas' user on the pairwise site.
 
 Since the pairwise api server authenticates each request we make to it, we'll need to create an allourideas user and photocracy user on the pairwise site.  These commands should be run on your install of the pairwise API.
-<pre>
-<code>cd ../pairwise-api
+<pre><code>cd ../pairwise-api
 ./bin/rake util:useradd[pairwisetest@dkapadia.com,wheatthins]
 ./bin/rake util:useradd[photocracytest@dkapadia.com,saltines]
-</code>
-</pre>
+</code></pre>
 
 
 h2. Add entry to local hosts file
