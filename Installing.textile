@@ -68,6 +68,10 @@ This allows you to visit http://photocracy:3001/.
 
 At this point, you should be able to navigate to http://localhost:3001/questions/new and create your own question. Once you've created a question, verify that voting and other site functionality work as expected.
 
+h2. Start Delayed Job Workers
+
+If you want to enable the export results as CSV feature, you'll need a delayed_job worker for All Our Ideas code and pairwise.  For development, you can use <code>./bin/rake jobs:work</code>
+
 h2. Setting up the test environment
 
 * Setup test database: <code>RAILS_ENV=test ./bin/rake db:create; ./bin/rake db:test:load; ./bin/rake db:test:prepare</code>
