@@ -79,3 +79,7 @@ h2. Setting up the test environment
 * The test pairwise server, should have the authorized user that the tests use (see above for the command to create that).  Check PAIRWISE_USERNAME and PAIRWISE_PASSWORD in config/environments/test.rb to see which user / pass that the tests user.  In pairwise directory, <code>./bin/rake util:useradd[testing@dkapadia.com,wheatthins]</code>
 * Running tests all: <code>./bin/cucumber --no-profile</code>
 * Running a specific feature: <code>./bin/cucumber --no-profile --require features --require lib features/voting/voting.feature</code>
+
+h2. Setting up a production environment
+
+We recommend using "Phusion Passenger":http://www.modrails.com/ with either Apache or nginx.  <code>config/environments/production.rb</code> contains some references to environment variables.  You could changes those to hard code the configuration or you could "set the environment variables in Passenger":http://blog.phusion.nl/2008/12/16/passing-environment-variables-to-ruby-from-phusion-passenger/.
