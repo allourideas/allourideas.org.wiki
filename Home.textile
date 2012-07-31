@@ -1,6 +1,7 @@
 Welcome to the allourideas.org wiki!
 
 * [[Installing]]
+* [[Forks and related projects]]
 
 There is some more documentation for the related pairwise-api project in the pairwise-api wiki here: 
 [[http://github.com/allourideas/pairwise-api/wiki]]
