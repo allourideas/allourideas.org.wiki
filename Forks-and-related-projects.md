@@ -1,0 +1,1 @@
+Please see [https://github.com/allourideas/pairwise-api/wiki/Open-source-projects-using-pairwise-api](https://github.com/allourideas/pairwise-api/wiki/Open-source-projects-using-pairwise-api) for forks and related projects.
