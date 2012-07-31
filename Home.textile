@@ -1,4 +1,4 @@
-Welcome to the AllOurIdeas.org wiki!
+Welcome to the allourideas.org wiki!
 
 * [[Installing]]
 
