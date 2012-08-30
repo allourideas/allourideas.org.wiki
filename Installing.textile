@@ -12,6 +12,10 @@ h3. RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
 <pre><code>sudo yum install -y ruby-devel make gcc libxml2-devel libxslt-devel libffi-devel GeoIP-devel mysql-devel mysql sqlite-devel ImageMagick</code></pre>
 
+h3. Debian-based distros (Ubuntu, etc.)
+
+<pre><code>sudo apt-get install -y libmysqlclient-dev libxslt1-dev libxml2-dev</code></pre>
+
 h2. Download code
 
 <pre><code>git clone git://github.com/allourideas/allourideas.org.git
