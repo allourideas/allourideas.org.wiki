@@ -2,6 +2,7 @@ h2. Requirements
 
 This code depends on the "pairwise-api.":https://github.com/allourideas/pairwise-api  You'll want to "install pairwise":https://github.com/allourideas/pairwise-api/wiki/Installing first before continuing.
 
+* git
 * ruby 1.8.7
 * rubygems
 * bundler 1.1.5
@@ -9,7 +10,10 @@ This code depends on the "pairwise-api.":https://github.com/allourideas/pairwise
 * redis 2.0.X (once installed simply run the redis-server executeable)
 * mysql-devel
 * ImageMagick
-* git
+
+h3. RedHat-based distros
+
+<pre><code>sudo yum install -y ruby-devel make gcc libxml2-devel libxslt-devel libffi-devel GeoIP-devel mysql-devel mysql sqlite-devel</code></pre>
 
 h2. Download code
 
