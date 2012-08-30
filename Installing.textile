@@ -3,7 +3,8 @@ h2. Requirements
 This code depends on the "pairwise-api.":https://github.com/allourideas/pairwise-api  You'll want to "install pairwise":https://github.com/allourideas/pairwise-api/wiki/Installing first before continuing.
 
 * ruby 1.8.7
-* bundler 1.0.21
+* rubygems
+* bundler 1.1.5
 * GeoIP-devel - development headers for GeoIP a C library
 * redis 2.0.X (once installed simply run the redis-server executeable)
 * mysql-devel
