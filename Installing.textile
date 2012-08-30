@@ -19,7 +19,7 @@ h2. Download code
 h2. Install the necessary gems
 
 <pre><code>cd allourideas.org
-bundle install --path vendor/ --binstubs
+bundle install --path vendor/ --binstubs --local
 </code></pre>
 
 
