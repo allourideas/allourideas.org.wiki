@@ -8,7 +8,7 @@ This code depends on the "pairwise-api.":https://github.com/allourideas/pairwise
 * bundler 1.1.5
 * redis 2.0.X (once installed simply run the redis-server executeable)
 
-h3. RedHat-based distros
+h3. RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
 <pre><code>sudo yum install -y ruby-devel make gcc libxml2-devel libxslt-devel libffi-devel GeoIP-devel mysql-devel mysql sqlite-devel ImageMagick</code></pre>
 
