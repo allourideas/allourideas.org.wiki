@@ -6,7 +6,7 @@ Welcome to the allourideas.org wiki!
 There is some more documentation for the related pairwise-api project in the pairwise-api wiki here: 
 [[http://github.com/allourideas/pairwise-api/wiki]]
 
-<h1> Mailing list </h1>
+<h2> Mailing list </h2>
 
 There is also a mailing list to discuss allourideas.org and related topics.  You can join that list or search its archives here:
 https://groups.google.com/forum/#!forum/allourideas
