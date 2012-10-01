@@ -1,6 +1,6 @@
 Welcome to the allourideas.org wiki!
 
-* [[Architecture]]
+* [[Architecture Overview]]
 * [[Installing]]
 * [[Forks and related projects]]
 
