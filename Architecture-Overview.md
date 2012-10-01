@@ -1,3 +1,4 @@
+
 # Components
 
 The primary components required for All Our Ideas are the following:
