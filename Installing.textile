@@ -76,7 +76,7 @@ At this point, you should be able to navigate to http://localhost:3001/questions
 
 h2. Start Delayed Job Workers
 
-If you want to enable the export results as CSV feature, you'll need a delayed_job worker for All Our Ideas code and pairwise.  For development, you can use <code>./bin/rake jobs:work</code>
+If you want to enable the export results as CSV feature, you'll need a delayed_job worker for All Our Ideas code and pairwise.  For development, you can use <code>./bin/rake jobs:work</code> For production you can use <code>RAILS_ENV=production ./script/delayed_job start</code>
 
 h2. Configuration
 
