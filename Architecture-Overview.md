@@ -9,7 +9,7 @@ The primary components required for All Our Ideas are the following:
 
 ## Pairwise server
 
-The All Our Ideas server relies on the pairwise application server to do most of the heavy lifting involved with the pairwise comparison.  The All Our Ideas server needs to know what URL to access the pairwise application server and what username and password to use.  These settings are done in the `API_HOST` `PAIRWISE_USERNAME` `PAIRWISE_PASSWORD` settings in `config/config.yml` Likewise the pairwse application needs to be configured to allow access from the username and password that the All Our Ideas server is configured with.
+The All Our Ideas server relies on the pairwise application server to do most of the heavy lifting involved with pairwise comparisons.  The All Our Ideas server needs to know what URL to access the pairwise application server and what username and password to use.  These settings are done in the `API_HOST` `PAIRWISE_USERNAME` `PAIRWISE_PASSWORD` settings in `config/config.yml` Likewise the pairwse application needs to be configured to allow access from the username and password that the All Our Ideas server is configured with.
 
 ## MySQL Server
 
