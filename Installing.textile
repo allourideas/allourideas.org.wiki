@@ -82,7 +82,7 @@ If you want to enable the export results as CSV feature, you'll need a delayed_j
 
 h2. Configuration
 
-The bulk of the configuration can be found in <code>config/config.yml</code> There is a section for each Rails environment (test, development, production, etc.). There you will be able to change the email addresses used within the application as well as some of the key configuration the informs the AOI how to communication and authenticate with the pairwise server.
+The bulk of the configuration can be found in <code>config/config.yml</code> There is a section for each Rails environment (test, development, production, etc.). There you will be able to change the email addresses used within the application, add an "Airbrake":http://airbrake.io/ API key, and some other key configuration that informs the AOI application how to communication and authenticate with the pairwise server.
 
 h2. Setting up the test environment
 
