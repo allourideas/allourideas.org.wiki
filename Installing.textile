@@ -50,14 +50,6 @@ h2. Configuration
 
 The bulk of the configuration can be found in <code>config/config.yml</code> There is a section for each Rails environment (test, development, production, etc.). There you will be able to change the email addresses used within the application, add an "Airbrake":http://airbrake.io/ API key, and some other key configuration that informs the AOI application how to communication and authenticate with the pairwise server.
 
-h2. Setting up the test environment
-
-* Setup test database: <code>RAILS_ENV=test ./bin/rake db:create; ./bin/rake db:test:load; ./bin/rake db:test:prepare</code>
-* You'll need a pairwise server running on port 4000.  In pairwise directory, <code>bundle exec ./script/server -p 4000</code>
-* The test pairwise server, should have the authorized user that the tests use (see above for the command to create that).  Check PAIRWISE_USERNAME and PAIRWISE_PASSWORD in config/config.yml to see which user / pass that the tests user.  In pairwise directory, <code>./bin/rake util:useradd[testing@dkapadia.com,wheatthins]</code>
-* Running tests all: <code>./bin/cucumber --no-profile</code>
-* Running a specific feature: <code>./bin/cucumber --no-profile --require features --require lib features/voting/voting.feature</code>
-
 h2. Setting up a production environment
 
 We recommend using "Phusion Passenger":https://www.phusionpassenger.com/download#open_source with either "Apache":http://www.modrails.com/documentation/Users%20guide%20Apache.html or "nginx":http://www.modrails.com/documentation/Users%20guide%20Nginx.html.  <code>config/config.yml</code> contains some references to environment variables.  You could changes those to hard code the configuration or you could "set the environment variables in Passenger":http://blog.phusion.nl/2008/12/16/passing-environment-variables-to-ruby-from-phusion-passenger/. We also recommend started the delayed_job workers with the following command <code>script/delayed_job start</code>
