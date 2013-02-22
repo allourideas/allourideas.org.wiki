@@ -44,7 +44,7 @@ h2. Set up the mysql database
 
 Open <code>config/database.yml</code> in the allourideas.org directory and edit the file, making sure the user (perhaps root) has access. I added the lines: 
 <pre><code>host: localhost
-user: root
+username: root
 password: my_password
 </code></pre>
 
