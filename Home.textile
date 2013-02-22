@@ -10,8 +10,8 @@ There is some more documentation for the related pairwise-api project in the pai
 <h3> Mailing list </h3>
 
 There is a mailing list to discuss allourideas.org and related topics.  You can search its archives here:
-https://groups.google.com/forum/#!forum/allourideas
+"https://groups.google.com/forum/#!forum/allourideas":https://groups.google.com/forum/#!forum/allourideas
 
-If you have a Google account, you can also join the mailing list from https://groups.google.com/forum/#!forum/allourideas.  
+If you have a Google account, you can also join the mailing list from "https://groups.google.com/forum/#!forum/allourideas":https://groups.google.com/forum/#!forum/allourideas.  
 
 If you do not have a Google account, you can subscribe to the list via email.  Just send an email to allourideas+subscribe@googlegroups.com. 
