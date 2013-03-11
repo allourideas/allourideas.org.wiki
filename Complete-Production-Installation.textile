@@ -5,7 +5,7 @@ h2. Set up the mysql database
 Open <code>config/database.yml</code> in the allourideas.org directory and add a production block in the file, making sure the user (perhaps root) has access. The production block should look something like: 
 <pre><code>production:
   <<: *default
-  database: pairwise_production
+  database: aoi_production
   host: localhost
   username: root
   password: my_password
