@@ -25,7 +25,7 @@ Since the pairwise api server authenticates each request we make to it, we'll ne
 
 <pre><code>cd ../pairwise-api
 RAILS_ENV=production ./bin/rake util:useradd[pairwisetest@example.com,wheatthins]
-RAILS_ENV=production ./bin/rake util:useradd[photocracytest@example,saltines]
+RAILS_ENV=production ./bin/rake util:useradd[photocracytest@example.com,saltines]
 </code></pre>
 
 h2. Add entry to local hosts file (photocracy only)
