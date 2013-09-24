@@ -19,6 +19,8 @@ Install apache or nginx through your operating system's package manager. We reco
 
 <code>config/config.yml</code> contains some references to environment variables.  You could changes those to hard code the configuration or you could "set the environment variables in Passenger":http://blog.phusion.nl/2008/12/16/passing-environment-variables-to-ruby-from-phusion-passenger/.
 
+The application occasionally needs to write to the <code>public/</code> directory, so the user that runs the application server (e.g., Passenger) should be able to write to the directories and files within the <code>public/</code> directory.
+
 h2. Create an authorized 'allourideas' user on the pairwise site.
 
 Since the pairwise api server authenticates each request we make to it, we'll need to create an allourideas user and photocracy user on the pairwise site.  These commands should be run on your install of the pairwise API.
