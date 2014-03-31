@@ -1,4 +1,3 @@
-
 # Components
 
 The primary components required for All Our Ideas are the following:
@@ -18,7 +17,7 @@ All Our Ideas is a typical Rails application with a MySQL server configured in `
 
 ## Redis Server
 
-The redis server is used by [A/Bingo](http://www.bingocardcreator.com/abingo) as well as a conduit by which the Pairwise and All Our Ideas server can share data when creating CSV files for export.
+The redis server is used by [A/Bingo](http://www.bingocardcreator.com/abingo).
 
 ## Delayed job workers
 
