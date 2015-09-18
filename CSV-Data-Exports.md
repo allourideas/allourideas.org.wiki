@@ -4,6 +4,8 @@ Administrators of a wiki survey may request CSV exports of their survey data on 
 
 ## Process Overview
 
+**Note: This only applies to installations that are running allourideas.org >= v3.3.0 and pairwise >= v3.2.0. Prior versions relied on a shared redis instance to communicate the intermediate CSV data.**
+
 When running your own installation of pairwise and AOI you'll need to ensure that both pairwise and AOI have their delayed_jobs processes running. Here's an overview of how the CSV export process works:
 
 1. Administrator requests a CSV export from the AOI wiki survey manage page.
