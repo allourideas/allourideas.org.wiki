@@ -21,4 +21,4 @@ The redis server is used by [A/Bingo](http://www.bingocardcreator.com/abingo).
 
 ## Delayed job workers
 
-The delayed job workers for both pairwise and All Our Ideas run in the background periodically checking the queue in the database for jobs that need to be completed.  These workers send out emails as well as some of the long running computations like exporting CSV files.  The workers should always be running for a production environment.  It's probably a good idea to monitor their status with something like [monit](http://mmonit.com/monit/) to ensure they continue to run.
+The delayed job workers for both pairwise and All Our Ideas run in the background periodically checking the queue in the database for jobs that need to be completed.  These workers send out emails as well as some of the long running computations like [[exporting CSV files|CSV-Data-Exports]].  The workers should always be running for a production environment.  It's probably a good idea to monitor their status with something like [monit](http://mmonit.com/monit/) to ensure they continue to run.
