@@ -10,7 +10,7 @@ This code depends on the "pairwise-api.":https://github.com/allourideas/pairwise
 
 h3. RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
-<pre><code>sudo yum install -y ruby-devel make gcc libxml2-devel libxslt-devel libffi-devel GeoIP-devel mysql-devel mysql sqlite-devel ImageMagick</code></pre>
+<pre><code>sudo yum install -y ruby-devel make gcc gcc-c++ libxml2-devel libxslt-devel libffi-devel GeoIP-devel mysql-devel mysql sqlite-devel ImageMagick</code></pre>
 
 h3. Debian-based distros (Ubuntu, etc.)
 
